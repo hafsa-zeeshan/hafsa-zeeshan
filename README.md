@@ -13,6 +13,9 @@
 |---|---|
 | [AI Chatbot with Memory](https://github.com/hafsa-zeeshan/genai-chatbot-memory) | Gemini chatbot that remembers context |
 | [The Tiebreaker AI](https://github.com/hafsa-zeeshan/The-Tiebreaker-AI) | Helps with decisions using pros/cons and SWOT |
+
+## 🐍 Contributions
+![Snake animation](https://raw.githubusercontent.com/hafsa-zeeshan/hafsa-zeeshan/output/snake.svg)
 | [CrewAI Research Project](https://github.com/hafsa-zeeshan/crewai-ai-research-project) | AI agents that research and write reports |
 | [Emotion Detector](https://github.com/hafsa-zeeshan/Emotion-detector) | Detects emotion in text with Flask |
 
